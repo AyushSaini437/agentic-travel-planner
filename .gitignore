@@ -18,3 +18,6 @@ __pycache__/
 logs/
 *.log
 .DS_Store
+
+# Local personal study notes (never pushed to repo)
+PERSONAL_NOTES.md
